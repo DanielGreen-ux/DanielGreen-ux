@@ -1,16 +1,15 @@
-## Hi there 👋
+### Hi there, I'm Daniel Green 👋
 
-<!--
-**DanielGreen-ux/DanielGreen-ux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aspiring AI Engineer | Python Developer | Learn2Earn Fellow**
 
-Here are some ideas to get you started:
+I am focusing on Python development, backend problem-solving, and building practical data and automation tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured Projects  
+- **20-log-search-and-analyzer** — A tested log analysis MVP that parses and stores uploaded JSONL files, allowing users to filter by severity, search by request ID, and track recurring errors.
+- **project-radar** — A unified platform bringing opportunity discovery, link checking, and practical utilities into one accessible workspace.
+- **The-CLI-Weather-Log-Tracker** — A command-line Python application for fetching, logging, and tracking historical weather data.
+- **housing.ai** — A web platform developed for property and housing listings.
+
+#### 📫 Connect With Me
+- **LinkedIn:** https://www.linkedin.com/in/danielgreen-dev
+- **Email:** dgreen24768@gmail.com
