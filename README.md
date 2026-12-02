@@ -9,6 +9,7 @@ I am focusing on Python development, backend problem-solving, and building pract
 - **project-radar** — A unified platform bringing opportunity discovery, link checking, and practical utilities into one accessible workspace.
 - **The-CLI-Weather-Log-Tracker** — A command-line Python application for fetching, logging, and tracking historical weather data.
 - **housing.ai** — A web platform developed for property and housing listings.
+- **project-ld-script** — A Python CLI tool that scrapes Google Maps for business leads by niche and location, cleans the data, and exports it to a polished Excel spreadsheet.
 
 #### 📫 Connect With Me
 - **LinkedIn:** https://www.linkedin.com/in/danielgreen-dev
